@@ -1,0 +1,14 @@
+{
+    "Bait": {
+        "_id": "Bait",
+        "colors": ["var(--lightgreen)", "var(--green)"]
+    },
+    "Fish": {
+        "_id": "Fish",
+        "colors": ["var(--lightblue)", "var(--blue)"]
+    },
+    "Fishing pole": {
+        "_id": "Fishing pole",
+        "colors": ["var(--yellow)", "var(--orange)"]
+    }
+}
